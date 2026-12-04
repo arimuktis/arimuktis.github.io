@@ -1,0 +1,24 @@
+[
+  {
+    "name": "BlindRoom",
+    "kind": "MOBILE · COMING SOON",
+    "language": "Google Play · KMP",
+    "featured": true,
+    "url": "https://play.google.com/store/apps/details?id=com.blindroom.app",
+    "image": "./assets/play-store-feature-graphic-1024x500.png",
+    "contain": false,
+    "description": "Privacy-first 1-on-1 video calling platform built with Hybrid Kotlin Multiplatform, Jetpack Compose, LiveKit WebRTC, and Supabase — featuring OS-level screen capture blocking and dynamic forensic watermarking.",
+    "topics": ["Hybrid KMP", "LiveKit", "Supabase"]
+  },
+  {
+    "name": "Work Wise",
+    "kind": "RETAIL ERP · LIVE",
+    "language": "NestJS · React · AI",
+    "featured": true,
+    "url": "https://workwise.id/",
+    "image": "./assets/workwise-og.jpg",
+    "contain": false,
+    "description": "Intelligent Retail ERP & Autonomous Business OS built as a TypeScript monorepo — unifying POS split payments, multi-warehouse inventory, Finance Hub, Redis/BullMQ queues, and a Gemini ReAct AI agent with pgvector RAG.",
+    "topics": ["NestJS + Prisma", "React + Vite", "Gemini AI"]
+  }
+]

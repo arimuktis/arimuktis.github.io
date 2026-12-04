@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://arimuktis.github.io/sitemap.xml
